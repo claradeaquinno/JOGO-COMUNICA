@@ -5799,7 +5799,357 @@ html body[data-color-vision="on"] #app .home-screen .menu-btn .menu-image.menu-i
   html body #app .home-screen .menu-btn .menu-ico { width: 100%; height: 100%; }
 }
 @media (max-width: 899px) { html body #app .home-screen .menu-btn .menu-ico { width: 90%; height: 90%; } }
+
+/* ===== Comunicar (carrossel) igual ao do Júnior: claro, cores padrão, palavra escolhida e Selecionar em amarelo ===== */
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .section-label { background: transparent !important; border: 0 !important; color: #103d5d !important; text-shadow: none !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .layer-label { display: table !important; margin-left: auto !important; margin-right: auto !important; width: auto !important; padding: 6px 16px !important; border-radius: 999px !important; background: #dfeeff !important; color: #103d5d !important; border: 1.5px solid #8aaebe !important; text-shadow: none !important; box-shadow: none !important; backdrop-filter: none !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .topbar-title { color: #103d5d !important; text-shadow: 0 2px 0 rgba(255,255,255,.8) !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar { background: #ffffff !important; border: 1.5px solid #8aaebe !important; color: #103d5d !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-placeholder { color: #3f6a8c !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card { background: #ffffff !important; border: 1.5px solid #8aaebe !important; color: #103d5d !important; opacity: 1 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card .label { color: #103d5d !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.center { background: #fff2bf !important; border: 3px solid #f3c84a !important; box-shadow: 0 6px 16px rgba(224,165,39,.25) !important; color: #103d5d !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-counter { display: table !important; margin: 6px auto 10px !important; color: #103d5d !important; background: transparent !important; font-weight: 800; text-shadow: none !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-arrow { background: #ffffff !important; border: 1.5px solid #8aaebe !important; color: #103d5d !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn { background: #f7c94d !important; color: #103d5d !important; border: 0 !important; box-shadow: 0 5px 0 #e0a527 !important; text-shadow: none !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .btn-erase, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .btn-clear, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .btn-speak, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .btn-fav, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .btn-fav-word { background: #ffffff !important; border: 1.5px solid #8aaebe !important; color: #103d5d !important; opacity: 1 !important; box-shadow: 0 3px 0 rgba(95,140,170,.16) !important; text-shadow: none !important; backdrop-filter: none !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button:disabled, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button[disabled], html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button[aria-disabled="true"] { background: #eef5fb !important; color: #6d8aa3 !important; border-color: #b8cfe0 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link { display: table !important; margin: 4px auto 0 !important; padding: 10px 22px !important; border-radius: 999px !important; background: #ffffff !important; border: 1.5px solid #8aaebe !important; color: #103d5d !important; text-decoration: none !important; font-weight: 800 !important; text-shadow: none !important; box-shadow: 0 3px 0 rgba(95,140,170,.16) !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .icon-btn { background: #ffffff !important; border: 1.5px solid #8aaebe !important; color: #103d5d !important; }
+
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row { display: grid !important; grid-template-columns: repeat(6, 1fr) !important; gap: 8px !important; width: 100% !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > * { grid-column: span 2 !important; width: auto !important; min-height: 46px !important; margin: 0 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > .btn-fav, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > .btn-fav-word { grid-column: span 3 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .icon-btn svg, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .icon-btn .app-line-icon { stroke: #103d5d !important; color: #103d5d !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]) #app#app .carousel-full-screen .topbar-title,
+html body[data-theme="dark"]:not([data-color-vision="on"]) #app#app .carousel-full-screen .section-label { color: #eef6ff !important; text-shadow: none !important; }
+
+/* ===== Carrossel do adulto: azul padrão e acabamento mais caprichado ===== */
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-full-content { max-width: 560px !important; margin: 0 auto !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .section-label { font-size: 12px !important; letter-spacing: .14em !important; font-weight: 800 !important; margin: 4px 2px 6px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar { min-height: 58px !important; border-radius: 18px !important; padding: 0 18px !important; box-shadow: inset 0 2px 4px rgba(16,61,93,.05), 0 3px 0 rgba(95,140,170,.14) !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .layer-label { font-size: 12px !important; letter-spacing: .12em !important; margin-top: 14px !important; margin-bottom: 4px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-wrap { display: flex !important; align-items: center !important; justify-content: center !important; gap: 10px !important; padding: 14px 0 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-track { display: flex !important; align-items: center !important; justify-content: center !important; gap: 10px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card { border-radius: 20px !important; box-shadow: 0 3px 0 rgba(95,140,170,.16) !important; transition: transform .2s, box-shadow .2s !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.side { transform: scale(.92) !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.side .label { font-size: .9rem !important; font-weight: 800 !important; color: #3f6a8c !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.center { background: #ffffff !important; border: 3px solid #2a72c8 !important; box-shadow: 0 0 0 6px rgba(42,114,200,.14), 0 10px 22px rgba(16,61,93,.14) !important; transform: none !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.center .label { color: #103d5d !important; font-size: 1.6rem !important; font-weight: 900 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-arrow { width: 48px !important; height: 48px !important; min-width: 48px !important; border-radius: 50% !important; display: grid !important; place-items: center !important; box-shadow: 0 3px 0 rgba(95,140,170,.16) !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-arrow:hover { background: #dfeeff !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-counter { font-size: 13px !important; color: #3f6a8c !important; margin: 2px auto 12px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn { background: #2a72c8 !important; color: #ffffff !important; box-shadow: 0 5px 0 #1f5aa3, 0 10px 20px rgba(42,114,200,.25) !important; min-height: 56px !important; border-radius: 18px !important; font-size: 1.15rem !important; font-weight: 900 !important; margin-bottom: 12px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn:hover { background: #3380d6 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #1f5aa3 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row { gap: 10px !important; margin-bottom: 10px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > * { min-height: 48px !important; border-radius: 14px !important; font-weight: 800 !important; font-size: .95rem !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button:not(:disabled):hover { background: #f2f8ff !important; border-color: #5f9bc9 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link { margin-top: 8px !important; }
+
+/* carrossel: palavras sempre dentro do cartão */
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card { overflow: hidden !important; padding: 8px 6px !important; display: flex !important; align-items: center !important; justify-content: center !important; box-sizing: border-box !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card .label { display: block; width: 100%; text-align: center !important; line-height: 1.12 !important; word-break: normal !important; overflow-wrap: break-word !important; hyphens: manual !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.center .label { font-size: 26px; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.side .label { font-size: 15px; }
+
+/* carrossel: mais espaço entre os elementos */
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-full-topbar { margin-bottom: 18px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .section-label { margin: 0 2px 8px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar { margin-bottom: 26px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .layer-label { margin-top: 0 !important; margin-bottom: 14px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-wrap { padding: 6px 0 !important; margin-bottom: 14px !important; gap: 14px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-track { gap: 14px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-counter { margin: 0 auto 22px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn { margin-bottom: 16px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row { gap: 12px !important; margin-bottom: 12px !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link { margin-top: 18px !important; }
+
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card .label { overflow-wrap: normal !important; word-break: keep-all !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn { margin-top: 22px !important; }
+
+@media (max-height: 790px) {
+  html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-full-topbar { margin-bottom: 10px !important; }
+  html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar { margin-bottom: 18px !important; }
+  html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn { margin-top: 16px !important; margin-bottom: 12px !important; }
+  html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link { margin-top: 12px !important; }
+}
+
+/* carrossel: azul fraquinho ao passar o mouse ou selecionar */
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button:not(:disabled):hover, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-arrow:hover, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link:hover, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .icon-btn:hover, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.side:hover, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar:hover, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button:not(:disabled):focus-visible, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-arrow:focus-visible, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link:focus-visible, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .icon-btn:focus-visible, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.side:focus-visible, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar:focus-visible, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button:not(:disabled).scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-arrow.scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link.scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .icon-btn.scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.side.scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar.scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .action-row > button:not(:disabled).accessibility-focus, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-arrow.accessibility-focus, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .back-link.accessibility-focus, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .icon-btn.accessibility-focus, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.side.accessibility-focus, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .phrase-bar.accessibility-focus {
+  background: #eaf3fd !important; border-color: #9cc3e6 !important; outline: none !important; box-shadow: 0 0 0 3px rgba(42,114,200,.10), 0 3px 0 rgba(95,140,170,.16) !important;
+}
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn:hover, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn:focus-visible, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn.scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .confirm-btn.accessibility-focus { background: #3a82d6 !important; outline: none !important; box-shadow: 0 0 0 3px rgba(42,114,200,.15), 0 5px 0 #1f5aa3 !important; }
+html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.center.scan-active, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.center.accessibility-focus, html body:not([data-color-vision="on"]) #app#app .carousel-full-screen .carousel-card.center:focus-visible { background: #f3f8fe !important; outline: none !important; }
 </style>
+<style id="correcao-tema-escuro">
+/* =====================================================================
+   CORREÇÃO DO TEMA ESCURO (desktop e celular)
+   Fica por último para vencer as regras antigas que forçavam cores claras.
+   Não mexe no modo daltonismo nem no tema claro.
+   ===================================================================== */
+html:has(body[data-theme="dark"]:not([data-color-vision="on"])):not(#_) { background: #0b1f31 !important; }
+
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) {
+  --dk-fundo: #0b1f31;
+  --dk-fundo-2: #102f48;
+  --dk-card: #17344d;
+  --dk-card-hover: #1e4263;
+  --dk-campo: #0f293e;
+  --dk-borda: #3f6685;
+  --dk-borda-campo: #4f7898;
+  --dk-texto: #eff7ff;
+  --dk-texto-2: #a9c4dc;
+  --dk-azul: #2a72c8;
+  --dk-azul-claro: #5aa7ff;
+  --dk-sombra: 0 3px 0 rgba(0, 0, 0, .28);
+}
+
+/* ---------- fundo geral (inclui a tela "Quem vai usar") ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_),
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_).profile-selection {
+  background: linear-gradient(180deg, #0b1f31 0%, #10304a 60%, #0d2740 100%) !important;
+  background-attachment: fixed !important;
+  color: var(--dk-texto) !important;
+}
+
+/* ---------- escolha de perfil ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .onboard-panel,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .onboard-panel h2 { color: var(--dk-texto) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .profile-choice-card {
+  background: var(--dk-card) !important; border-color: var(--dk-borda) !important; box-shadow: var(--dk-sombra) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .profile-choice-card:hover { background: var(--dk-card-hover) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .profile-choice-card .title { color: var(--dk-texto) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .profile-choice-arrow {
+  background: #24476a !important; color: var(--dk-texto) !important; border-color: var(--dk-borda) !important;
+}
+
+/* ---------- botões redondos de voltar / engrenagem ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .icon-btn,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-arrow {
+  background: var(--dk-card) !important; color: var(--dk-texto) !important; border-color: var(--dk-borda) !important; box-shadow: var(--dk-sombra) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .icon-btn:hover,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-arrow:hover { background: var(--dk-card-hover) !important; }
+
+/* ---------- campo "Minha frase" e etiquetas ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .phrase-bar {
+  background: var(--dk-campo) !important; color: var(--dk-texto) !important; border-color: var(--dk-borda-campo) !important; box-shadow: none !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .phrase-placeholder { color: var(--dk-texto-2) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .phrase-chip {
+  background: #24476a !important; color: var(--dk-texto) !important; border-color: var(--dk-borda) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .layer-label {
+  background: #24476a !important; color: var(--dk-texto) !important; border-color: var(--dk-borda) !important;
+}
+
+/* ---------- cartões do carrossel ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-card {
+  background: var(--dk-card) !important; border-color: var(--dk-borda) !important; box-shadow: var(--dk-sombra) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-card .label,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-card * { color: var(--dk-texto) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-card.center {
+  background: #1d4466 !important; border-color: var(--dk-azul-claro) !important;
+  box-shadow: 0 0 0 3px rgba(90, 167, 255, .25), var(--dk-sombra) !important;
+}
+
+/* ---------- botões de ação (Apagar, Limpar, Falar, Favoritar, Ver categorias) ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .action-row button,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .back-link,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz .personalize-action {
+  background: var(--dk-card) !important; color: var(--dk-texto) !important; border: 1.5px solid var(--dk-borda) !important; box-shadow: var(--dk-sombra) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .action-row button:hover:not(:disabled),
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .back-link:hover,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz .personalize-action:hover { background: var(--dk-card-hover) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .action-row button:disabled {
+  background: #12283c !important; color: #6f8ca6 !important; border-color: #2a4a66 !important; box-shadow: none !important; opacity: 1 !important;
+}
+
+/* ---------- Favoritos: botão de remover menor e escuro ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .word-favorite-remove {
+  background: #3a2230 !important; color: #ff9b8f !important; border: 1px solid #7a3b44 !important; box-shadow: none !important;
+}
+
+/* ---------- Personalizar ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz-lado h3 { color: var(--dk-texto) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz-lado .field-label,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz-lista-titulo,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz .custom-list > span:not(.custom-chip),
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz .custom-chip small { color: var(--dk-texto-2) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz-lado #newWordLabel {
+  background: var(--dk-campo) !important; color: var(--dk-texto) !important; border-color: var(--dk-borda-campo) !important; box-shadow: none !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz-lado #newWordLabel::placeholder { color: #7f9bb5 !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz .personalize-action-save { border: 2.5px solid var(--dk-azul-claro) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz .custom-chip {
+  background: var(--dk-card) !important; color: var(--dk-texto) !important; border-color: var(--dk-borda) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .pz .custom-chip .x { background: #24476a !important; color: var(--dk-texto) !important; }
+
+/* ---------- Desafio: "Ouvir minha frase" desativado legível ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .speak-btn:disabled {
+  background: #3b3a24 !important; color: #d9c98a !important; border-color: #6b6233 !important; opacity: 1 !important; box-shadow: none !important;
+}
+
+/* ---------- Meu Comunica: botões no azul do tema escuro ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .submit-btn {
+  background: var(--dk-azul) !important; color: #ffffff !important; border: 1.5px solid var(--dk-azul-claro) !important; box-shadow: var(--dk-sombra) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .submit-btn:hover { background: #3a84dc !important; }
+
+/* ---------- Abertura, formulário e tela "Olá" ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-tela,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-tela.cf-ola2 { background: var(--dk-fundo) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-arco {
+  background: linear-gradient(180deg, #17344d 0%, #132d44 55%, #10283d 100%) !important;
+  box-shadow: 0 0 0 10px rgba(63, 102, 133, .35), 0 0 0 22px rgba(63, 102, 133, .15), 0 20px 40px rgba(0, 0, 0, .35) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-carga { background: var(--dk-campo) !important; border-color: var(--dk-borda) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-tela .cf-titulo,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-formtela .cf-titulo,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-tela .cf-campo > span,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-tela .cf-campo > legend,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola-titulo,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola2 .cf2-msg .cf2-titulo { color: var(--dk-texto) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-tela .cf-sub,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-formtela .cf-sub,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-tela .cf-pular,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola-txt,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-carga-txt,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola2 .cf2-msg .cf2-sub,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola2 .cf2-dica { color: var(--dk-texto-2) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola2 .cf2-msg .cf2-sub b,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola2 .cf2-dica b,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola-txt b { color: var(--dk-azul-claro) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-passos span { background: rgba(90, 167, 255, .22) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-passos span.ok { background: var(--dk-azul-claro) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-formtela .cf-form,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf2-nuvem {
+  background: linear-gradient(180deg, #17344d 0%, #132d44 60%, #10283d 100%) !important; box-shadow: 0 -8px 24px rgba(0, 0, 0, .3) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-selo {
+  background: var(--dk-card) !important; box-shadow: 0 0 0 8px rgba(63, 102, 133, .4), 0 10px 22px rgba(0, 0, 0, .35) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-campo input,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-form input#cfNome,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-form input#cfIdade {
+  background: var(--dk-campo) !important; color: var(--dk-texto) !important; border: 1.5px solid var(--dk-borda-campo) !important; box-shadow: none !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-campo input::placeholder { color: #7f9bb5 !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-opcao {
+  background: var(--dk-card) !important; color: var(--dk-texto) !important; border: 1.5px solid var(--dk-borda) !important; box-shadow: var(--dk-sombra) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-opcao[aria-pressed="true"] { border: 3px solid var(--dk-azul-claro) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-opcao[aria-pressed="true"]::before { color: var(--dk-azul-claro) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-enviar {
+  background: var(--dk-azul) !important; color: #ffffff !important; border: 1.5px solid var(--dk-azul-claro) !important; box-shadow: var(--dk-sombra) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-enviar:hover,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-opcao:hover { filter: brightness(1.12); }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf2-logo {
+  background: linear-gradient(160deg, #1d4466, #17344d) !important; border-color: #3f86c9 !important;
+  box-shadow: 0 0 0 10px rgba(63, 134, 201, .2), 0 14px 28px rgba(0, 0, 0, .35) !important;
+}
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf2-chip { background: var(--dk-card) !important; box-shadow: 0 6px 16px rgba(0, 0, 0, .35) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf2-chip em { color: var(--dk-texto) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf2-pontos i { background: #2a4a66 !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf2-pontos i.ok { background: var(--dk-azul-claro) !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .cf-ola2 .cf2-faisca { background: #3f6685 !important; }
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_) .cf-circulo { background: #0b1f31 !important; }
+
+/* ---------- ícones dentro dos botões redondos (estavam azul-escuro no fundo escuro) ---------- */
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .icon-btn svg, html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .icon-btn .app-line-icon,
+html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-arrow svg, html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .carousel-arrow .seta-svg { stroke: #eff7ff !important; color: #eff7ff !important; }
+
+/* ---------- Teclado circular: palavras não quebram no meio ---------- */
+html body #app .circular-mode-screen .anel-externo .tecla {
+  overflow-wrap: normal !important; word-break: normal !important; hyphens: none !important; white-space: normal !important;
+}
+@media (max-width: 360px) {
+  html body #app .circular-mode-screen .teclado-area .anel-externo .tecla { width: 50px !important; height: 50px !important; }
+}
+/* ---------- Teclado circular: bolhas escuras no tema noturno (celular) ---------- */
+@media (max-width: 420px) {
+  html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .teclado-area .anel-externo .tecla,
+  html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .teclado-area .anel-externo .tecla:hover,
+  html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .teclado-area .anel-externo .tecla:focus,
+  html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .teclado-area .anel-externo .tecla:focus-visible {
+    background: #17344d !important; border: 1px solid #4f7898 !important; color: #eff7ff !important; box-shadow: 0 2px 7px rgba(0, 0, 0, .35) !important;
+  }
+  html body[data-theme="dark"]:not([data-color-vision="on"]):not(#_):not(#_) #app .teclado-area .anel-externo .tecla:empty { background: transparent !important; border-color: transparent !important; box-shadow: none !important; }
+}
+@media (max-width: 420px) {
+  html body:not([data-color-vision="on"]) #app .teclado-area .anel-externo .tecla:empty { background: transparent !important; border-color: transparent !important; box-shadow: none !important; }
+}
+
+/* ---------- Botões do menu do teclado circular: texto sempre dentro da bola ---------- */
+html body #app .circular-mode-screen .satelite {
+  padding: 0 !important; white-space: nowrap !important; overflow: hidden !important;
+  display: grid !important; place-items: center !important; text-align: center !important; line-height: 1 !important;
+}
+@media (max-width: 420px) {
+  html body #app .circular-mode-screen .satelite { width: 50px !important; height: 50px !important; letter-spacing: -0.01em !important; }
+}
+
+/* ===================== DESAFIO: layout organizado (celular e computador) ===================== */
+html body:not(#_):not(#_) #app .desafio-screen { width: min(100%, 620px) !important; max-width: 620px !important; margin: 0 auto !important; display: flex !important; flex-direction: column !important; gap: 10px !important; }
+html body:not(#_):not(#_) #app .desafio-screen > * { margin-top: 0 !important; margin-bottom: 0 !important; }
+html body:not(#_):not(#_) #app .desafio-screen .stars {
+  align-self: center !important; display: inline-flex !important; align-items: center !important; gap: 6px !important;
+  padding: 6px 14px !important; border-radius: 999px !important; font-weight: 800 !important; font-size: 1rem !important;
+  background: rgba(247, 201, 77, .18) !important; border: 1.5px solid rgba(217, 163, 20, .45) !important; color: #9a6c00 !important;
+}
+html body:not(#_):not(#_) #app .desafio-screen .challenge-card { padding: 16px 18px !important; text-align: center !important; }
+html body:not(#_):not(#_) #app .desafio-screen .challenge-card .emoji:empty { display: none !important; }
+html body:not(#_):not(#_) #app .desafio-screen .challenge-card p { margin: 0 !important; font-size: 1.1rem !important; font-weight: 800 !important; line-height: 1.35 !important; }
+html body:not(#_):not(#_) #app .desafio-screen .section-label { margin: 6px 0 -2px !important; }
+html body:not(#_):not(#_) #app .desafio-screen .action-row { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; margin: 0 !important; }
+html body:not(#_):not(#_) #app .desafio-screen .action-row > button { width: 100% !important; min-height: 46px !important; margin: 0 !important; }
+html body:not(#_):not(#_) #app .desafio-screen .word-grid {
+  display: grid !important; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)) !important;
+  gap: 10px !important; margin: 0 !important; width: 100% !important;
+}
+html body:not(#_):not(#_) #app .desafio-screen .word-grid .word-card {
+  position: relative !important; display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important;
+  gap: 4px !important; min-height: 92px !important; height: 100% !important; width: auto !important; margin: 0 !important;
+  padding: 14px 30px 12px !important; text-align: center !important; box-sizing: border-box !important;
+}
+html body:not(#_):not(#_) #app .desafio-screen .word-grid .word-card .emoji:empty { display: none !important; }
+html body:not(#_):not(#_) #app .desafio-screen .word-grid .word-card .label {
+  margin: 0 !important; font-size: 1.05rem !important; font-weight: 800 !important; line-height: 1.15 !important;
+  overflow-wrap: normal !important; word-break: normal !important; hyphens: none !important;
+}
+html body:not(#_):not(#_) #app .desafio-screen .word-grid .word-card .description {
+  margin: 0 !important; font-size: .78rem !important; line-height: 1.25 !important;
+  display: -webkit-box !important; -webkit-line-clamp: 2 !important; -webkit-box-orient: vertical !important; overflow: hidden !important;
+}
+html body:not(#_):not(#_) #app .desafio-screen .word-grid .word-card .favorite-toggle {
+  position: absolute !important; top: 6px !important; right: 6px !important; left: auto !important; margin: 0 !important;
+  width: 26px !important; height: 26px !important; min-width: 0 !important; min-height: 0 !important; padding: 0 !important;
+  display: grid !important; place-items: center !important; font-size: 15px !important; line-height: 1 !important;
+  background: transparent !important; border: 0 !important; box-shadow: none !important;
+}
+html body:not(#_):not(#_) #app .desafio-screen .speak-btn { width: 100% !important; min-height: 52px !important; margin: 4px 0 0 !important; font-size: 1.05rem !important; font-weight: 800 !important; }
+html body:not(#_):not(#_) #app .desafio-screen #skipChallenge {
+  align-self: center !important; display: inline-flex !important; align-items: center !important; gap: 6px !important;
+  padding: 10px 20px !important; border-radius: 999px !important; text-decoration: none !important; font-weight: 800 !important; cursor: pointer;
+}
+html body[data-theme="light"]:not(#_):not(#_) #app .desafio-screen .speak-btn:disabled {
+  background: #e6eef6 !important; color: #5f7d96 !important; border: 1.5px dashed #a9c0d3 !important; box-shadow: none !important; opacity: 1 !important;
+}
+html body[data-theme="light"]:not(#_):not(#_) #app .desafio-screen #skipChallenge { background: #ffffff !important; border: 1.5px solid #8aaebe !important; color: #103d5d !important; }
+html body[data-theme="dark"]:not(#_):not(#_) #app .desafio-screen .stars { color: #f7c94d !important; background: rgba(247, 201, 77, .12) !important; }
+html body[data-theme="dark"]:not(#_):not(#_) #app .desafio-screen #skipChallenge { background: #17344d !important; border: 1.5px solid #3f6685 !important; color: #eff7ff !important; }
+@media (max-width: 360px) {
+  html body:not(#_):not(#_) #app .desafio-screen .word-grid { grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+  html body:not(#_):not(#_) #app .desafio-screen .word-grid .word-card { padding: 12px 26px 10px !important; min-height: 84px !important; }
+}
+</style>
+
 </head>
 
 <body>
@@ -6789,11 +7139,13 @@ function render() {
 
   if (STATE.screen === 'circularMode') {
     initCircularKeyboard();
+    ajustarGeometriaTeclado();
   }
 
   if (STATE.screen === 'personalize') pzMoverAcoes();
 
   renderLineIcons();
+  carrosselEncaixar();
 
 
 
@@ -7950,12 +8302,11 @@ function renderChallenge() {
 
     </div>
 
-    <div class="screen">
+    <div class="screen desafio-screen">
 
       <div class="stars">
-        
-        ${STATE.data.profile.stars}
-        estrelas
+        <span aria-hidden="true">★</span>
+        ${STATE.data.profile.stars} ${STATE.data.profile.stars === 1 ? 'estrela' : 'estrelas'}
       </div>
 
       <div class="challenge-card">
@@ -8322,6 +8673,24 @@ function renderAbout() {
 }
 
 
+
+
+/* Carrossel: diminui a letra de cada palavra até ela caber inteira dentro do cartão */
+function carrosselEncaixar() {
+  document.querySelectorAll('#app .carousel-card .label').forEach(label => {
+    const card = label.closest('.carousel-card'); if (!card) return;
+    const centro = card.classList.contains('center');
+    let tam = centro ? 26 : 15; const min = centro ? 13 : 10;
+    label.style.setProperty('font-size', tam + 'px', 'important');
+    let voltas = 0;
+    const medir = () => { const r = document.createRange(); r.selectNodeContents(label); const b = r.getBoundingClientRect(); return [b.height, Math.max(b.width, label.scrollWidth > label.clientWidth ? 9999 : 0)]; };
+    while ((medir()[0] > card.clientHeight - 22 || medir()[1] > card.clientWidth - 12) && tam > min && voltas++ < 30) {
+      tam -= 1; label.style.setProperty('font-size', tam + 'px', 'important');
+    }
+    label.style.setProperty('font-size', tam + 'px', 'important');
+  });
+}
+window.addEventListener('resize', () => { if (typeof STATE !== 'undefined' && STATE.screen === 'carouselMode') carrosselEncaixar(); });
 
 function attachHandlers() {
 
@@ -10018,6 +10387,7 @@ function atualizarTextoDasTeclas(anel, palavras) {
         tecla.dataset.valor = texto;
         tecla.setAttribute("aria-label", texto ? `Sugestão: ${texto}` : "Sem sugestão disponível");
     });
+    if (aneis[1] === anel) ajustarFonteDasTeclas(anel);
 }
 
 // ==== Integração opcional com Gemini via proxy local ====
@@ -10495,7 +10865,7 @@ function posicionarMenuOrbital() {
     const anguloBase = ANGULO_BASE_MENU[direcaoAtiva] ?? 0;
     // A argola externa ocupa 85% da área (raio ≈ 42,5%).
     // 52% deixa uma pequena folga para os botões sem alterar o arco.
-    const raio = sugestoesVisiveis ? 52 : 43;
+    const raio = raioDosSatelites();
     const total = botoesMenu.length;
 
     botoesMenu.forEach((botao, indice) => {
@@ -10512,6 +10882,124 @@ function posicionarMenuOrbital() {
         botao.dataset.angulo = String(anguloGraus);
     });
 }
+
+// ==== Geometria do teclado circular ====
+// A argola de fora é calculada a partir do tamanho das bolhas de palavra:
+// largura da faixa = bolha + folga dos dois lados. Assim as sugestões
+// ficam sempre centralizadas dentro da faixa, sem invadir a argola de
+// dentro nem passar da borda — no computador e no celular.
+const CK_FOLGA_FAIXA = 6;      // px entre a bolha e as bordas da faixa
+const CK_FOLGA_SATELITE = 10;  // px entre a argola e os botões do menu
+let ckGeometria = null;
+
+function raioDosSatelites() {
+    if (!ckGeometria) return sugestoesVisiveis ? 52 : 43;
+    const { area, externo, meio, satelite } = ckGeometria;
+    const borda = sugestoesVisiveis ? externo / 2 : meio / 2;
+    return ((borda + CK_FOLGA_SATELITE + satelite / 2) / area) * 100;
+}
+
+function reposicionarTeclasDoAnel(anel) {
+    anel.teclas.forEach((tecla, posicao) => {
+        const angulo = (posicao / anel.teclas.length) * 360 - 90;
+        tecla.style.left = `${50 + Math.cos(angulo * Math.PI / 180) * anel.raio * 0.5}%`;
+        tecla.style.top = `${50 + Math.sin(angulo * Math.PI / 180) * anel.raio * 0.5}%`;
+    });
+}
+
+function ajustarGeometriaTeclado() {
+    const areaEl = document.querySelector(".circular-mode-screen .teclado-area");
+    if (!areaEl || !aneis || aneis.length < 2) return;
+    const area = areaEl.clientWidth;
+    if (!area) return;
+
+    const teclaExterna = aneis[1].teclas[0];
+    const bolha = teclaExterna ? Math.max(teclaExterna.offsetWidth, teclaExterna.offsetHeight) : (ckGeometria?.bolha || 52);
+    const faixa = bolha + CK_FOLGA_FAIXA * 2;
+
+    // Argola de dentro mantém 60% da área; a de fora é ela + a faixa das bolhas.
+    let meio = Math.round(area * 0.6);
+    let externo = meio + faixa * 2;
+    // Se não couber na área (celular pequeno), a de dentro diminui para a faixa continuar inteira.
+    const limite = Math.round(area * 0.98);
+    if (externo > limite) {
+        externo = limite;
+        meio = externo - faixa * 2;
+    }
+
+    // No celular, os botões do menu (limpar, concluir...) não podem sair da tela:
+    // se faltar espaço dos lados, a argola toda diminui um pouco.
+    const satelite = botoesMenu[0] ? botoesMenu[0].offsetWidth : 54;
+    const caixa = areaEl.getBoundingClientRect();
+    const centroX = caixa.left + caixa.width / 2;
+    const margemLateral = Math.min(centroX, window.innerWidth - centroX) - 4;
+    const fatorLateral = Math.abs(Math.cos((90 + ARCO_MENU_GRAUS / 2) * Math.PI / 180));
+    const raioMaximo = (margemLateral - satelite / 2) / fatorLateral;
+    if (externo / 2 + CK_FOLGA_SATELITE + satelite / 2 > raioMaximo) {
+        externo = Math.round(2 * (raioMaximo - CK_FOLGA_SATELITE - satelite / 2));
+        meio = externo - faixa * 2;
+    }
+
+    const anelMeio = aneis[0].elemento;
+    const anelExterno = aneis[1].elemento;
+    [[anelMeio, meio], [anelExterno, externo]].forEach(([el, tamanho]) => {
+        el.style.setProperty("width", `${tamanho}px`, "important");
+        el.style.setProperty("height", `${tamanho}px`, "important");
+    });
+
+    // Centro das bolhas = meio da faixa (em % do diâmetro da argola de fora, como o resto do código usa).
+    const centroBolhas = externo / 2 - faixa / 2;
+    aneis[1].raio = (centroBolhas / externo) * 200;
+    reposicionarTeclasDoAnel(aneis[1]);
+
+    ckGeometria = { area, externo, meio, satelite, bolha };
+    posicionarMenuOrbital();
+    ajustarFonteDasTeclas(aneis[1]);
+    ajustarFonteAoCirculo(botoesMenu, 7.5);
+    // Se a fonte do site (Manrope) terminar de carregar depois, mede de novo.
+    if (document.fonts && document.fonts.status !== "loaded") {
+        document.fonts.ready.then(() => {
+            ajustarFonteDasTeclas(aneis[1]);
+            ajustarFonteAoCirculo(botoesMenu, 7.5);
+        });
+    }
+}
+
+// Diminui a letra só das palavras que não cabem na bolha (ex.: "gostaria",
+// "estou com"), sem quebrar a palavra no meio.
+const ckCanvasMedida = document.createElement("canvas").getContext("2d");
+function ajustarFonteDasTeclas(anel) {
+    if (!anel) return;
+    ajustarFonteAoCirculo(anel.teclas);
+}
+
+// Mede cada palavra e diminui a letra até ela caber dentro do círculo
+// (vale para as bolhas de sugestão e para os botões do menu, ex.: "recarregar").
+function ajustarFonteAoCirculo(elementos, minimo = 9) {
+    elementos.forEach((tecla) => {
+        tecla.style.removeProperty("font-size");
+        const texto = tecla.textContent.trim();
+        if (!texto || !tecla.offsetWidth) return;
+        const estilo = getComputedStyle(tecla);
+        // Num círculo a linha útil é menor que o diâmetro: ~80% dele.
+        const espaco = Math.min(
+            tecla.clientWidth - parseFloat(estilo.paddingLeft) - parseFloat(estilo.paddingRight) - 4,
+            tecla.offsetWidth * 0.8
+        );
+        const palavras = texto.split(/\s+/);
+        let tamanho = parseFloat(estilo.fontSize);
+        const larguraMaior = (t) => {
+            ckCanvasMedida.font = `${estilo.fontWeight} ${t}px ${estilo.fontFamily}`;
+            return Math.max(...palavras.map((p) => ckCanvasMedida.measureText(p).width));
+        };
+        while (tamanho > minimo && larguraMaior(tamanho) > espaco) tamanho -= 0.25;
+        if (tamanho < parseFloat(estilo.fontSize)) tecla.style.setProperty("font-size", `${tamanho}px`, "important");
+    });
+}
+
+window.addEventListener("resize", () => {
+    if (typeof STATE !== "undefined" && STATE.screen === "circularMode") ajustarGeometriaTeclado();
+});
 
 function mostrarAnelSugestoes() {
     sugestoesVisiveis = true;
