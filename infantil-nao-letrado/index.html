@@ -5092,10 +5092,10 @@ html body #app .home-screen .menu-caption { text-align: left !important; font-si
   html body #app .home-screen .menu-caption { text-align: center !important; font-size: .95rem !important; line-height: 1.2 !important; }
 }
 </style>
-<script src="pictogramas.js?v=3"></script>
+<script src="pictogramas.js?v=4"></script>
 <script defer src="sem-texto.js?v=6"></script>
 <link rel="stylesheet" href="../menu-inicial.css">
-<link rel="stylesheet" href="sem-texto.css?v=12">
+<link rel="stylesheet" href="sem-texto.css?v=13">
 </head>
 
 <body>
@@ -7016,7 +7016,11 @@ function renderCategories() {
           return `
             <div class="cat-card" data-category="${category.id}" role="button" tabindex="0"
               aria-label="Categoria ${category.label}, ${count} palavras">
+<<<<<<< Updated upstream
               ${ilustracaoCategoria(category)}
+=======
+              ${ilustracaoCategoriaVisual(category, allWords().filter(word => word.cat === category.id))}
+>>>>>>> Stashed changes
               <div class="label">${category.label}</div>
               <div class="count">${count} palavras</div>
             </div>

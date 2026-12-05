@@ -236,3 +236,17 @@ test('concluir fecha a argola antes da API e não sobrescreve edição posterior
   await completed;
   assert.equal(context.valor.textContent,'Eu quero água.');
 });
+
+test('todas as categorias exibem ilustrações, inclusive categorias personalizadas', () => {
+  const context = vm.createContext({});
+  vm.runInContext(fs.readFileSync(path.join(root, 'infantil-nao-letrado/pictogramas.js'), 'utf8'), context);
+  for (const id of ['pessoas', 'necessidades', 'comida', 'sentimentos', 'atividades', 'lugares', 'acoes']) {
+    const illustration = context.ilustracaoCategoriaVisual({id});
+    assert.equal((illustration.match(/<svg/g) || []).length, 3, id);
+    assert.doesNotMatch(illustration, /undefined/);
+  }
+  assert.match(context.ilustracaoCategoriaVisual({id:'minha'}, [{label:'maçã'}]), /<svg/);
+  assert.match(context.ilustracaoCategoriaVisual({id:'vazia'}), /<svg/);
+  const html = fs.readFileSync(path.join(root, 'infantil-nao-letrado/index.html'), 'utf8');
+  assert.match(html, /\$\{ilustracaoCategoriaVisual\(category,/);
+});

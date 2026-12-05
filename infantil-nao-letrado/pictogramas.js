@@ -47,3 +47,21 @@ function pictogramaSugestao(palavra) {
   if (!desenho) return '';
   return '<svg class="sugestao-pictograma" viewBox="0 0 64 64" fill="none" stroke="#26485d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+desenho+'</svg>';
 }
+
+function ilustracaoCategoriaVisual(categoria, palavras = []) {
+  const grupos = {
+    pessoas: ['mãe', 'pai', 'pessoa'],
+    necessidades: ['água', 'banheiro', 'dormir'],
+    comida: ['maçã', 'banana', 'pão'],
+    sentimentos: ['feliz', 'triste', 'com medo'],
+    atividades: ['brincar', 'desenhar', 'música'],
+    lugares: ['casa', 'escola', 'parque'],
+    acoes: ['passear', 'abraço', 'desenhar']
+  };
+  const figuras = (grupos[categoria.id] || palavras.map(word => word.label))
+    .map(pictogramaSugestao).filter(Boolean).slice(0, 3);
+  if (!figuras.length) {
+    figuras.push('<svg viewBox="0 0 64 64" fill="none" stroke="#26485d" stroke-width="2.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 19V12h20l7 7h25v35H6Z" fill="#f4df9e"/><rect x="16" y="25" width="30" height="23" rx="3" fill="#bfdeef"/><path d="m19 43 8-9 7 6 5-4 5 7"/><circle cx="37" cy="30" r="3" fill="#fff6dc"/></svg>');
+  }
+  return '<div class="categoria-ilustracao" aria-hidden="true">' + figuras.map(figura => '<span class="categoria-figura">'+figura+'</span>').join('') + '</div>';
+}
